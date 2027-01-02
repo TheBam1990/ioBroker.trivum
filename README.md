@@ -51,6 +51,6 @@ Button states reset automatically after a successful request. `info.connection` 
 
 ## License
 
-Copyright (c) 2021-2026 TheBam <elektrobam@gmx.de>
+Copyright (c) 2021-2027 TheBam <elektrobam@gmx.de>
 
 MIT License. See [LICENSE](LICENSE).
